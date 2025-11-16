@@ -1,0 +1,32 @@
+[
+  {
+    "name": "chessboard",
+    "resolution": "32x32",
+    "pixels": 1024,
+    "bdd_nodes": 3,
+    "node_pct_vs_pixels": 0.29296875,
+    "png_bytes": 80,
+    "bdd_json_bytes": 342,
+    "size_ratio": 4.275
+  },
+  {
+    "name": "diamond",
+    "resolution": "39x39",
+    "pixels": 1521,
+    "bdd_nodes": 145,
+    "node_pct_vs_pixels": 9.533201840894149,
+    "png_bytes": 231,
+    "bdd_json_bytes": 7021,
+    "size_ratio": 30.393939393939394
+  },
+  {
+    "name": "block_bdd",
+    "resolution": "48x48",
+    "pixels": 2304,
+    "bdd_nodes": 42,
+    "node_pct_vs_pixels": 1.8229166666666667,
+    "png_bytes": 137,
+    "bdd_json_bytes": 2158,
+    "size_ratio": 15.751824817518248
+  }
+]

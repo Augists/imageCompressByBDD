@@ -1,0 +1,68 @@
+[
+  {
+    "name": "block_bdd.bdf",
+    "bdf_bytes": 380,
+    "zlib_bytes": 283,
+    "saved_vs_bdf_zlib_pct": 25.526315789473685
+  },
+  {
+    "name": "chessboard.bdf",
+    "bdf_bytes": 212,
+    "zlib_bytes": 162,
+    "saved_vs_bdf_zlib_pct": 23.58490566037736
+  },
+  {
+    "name": "chessboard_cli.bdf",
+    "bdf_bytes": 258,
+    "zlib_bytes": 161,
+    "saved_vs_bdf_zlib_pct": 37.5968992248062
+  },
+  {
+    "name": "concentric_grayscale.bdf",
+    "bdf_bytes": 22332,
+    "zlib_bytes": 13912,
+    "saved_vs_bdf_zlib_pct": 37.733167521334955
+  },
+  {
+    "name": "diamond.bdf",
+    "bdf_bytes": 502,
+    "zlib_bytes": 361,
+    "saved_vs_bdf_zlib_pct": 28.086124401913875
+  },
+  {
+    "name": "diamond_cli.bdf",
+    "bdf_bytes": 1420,
+    "zlib_bytes": 520,
+    "saved_vs_bdf_zlib_pct": 63.38028169014084
+  },
+  {
+    "name": "gradient_cli.bdf",
+    "bdf_bytes": 5142,
+    "zlib_bytes": 1722,
+    "saved_vs_bdf_zlib_pct": 66.51736492127345
+  },
+  {
+    "name": "gradient_grayscale.bdf",
+    "bdf_bytes": 1628,
+    "zlib_bytes": 865,
+    "saved_vs_bdf_zlib_pct": 46.870637119113575
+  },
+  {
+    "name": "rgb_blocks_cli.bdf",
+    "bdf_bytes": 4000,
+    "zlib_bytes": 1099,
+    "saved_vs_bdf_zlib_pct": 72.525
+  },
+  {
+    "name": "rgb_blocks_rgb.bdf",
+    "bdf_bytes": 1744,
+    "zlib_bytes": 437,
+    "saved_vs_bdf_zlib_pct": 74.94266055045871
+  },
+  {
+    "name": "rgb_rings_rgb.bdf",
+    "bdf_bytes": 30793,
+    "zlib_bytes": 3937,
+    "saved_vs_bdf_zlib_pct": 87.20464893169133
+  }
+]

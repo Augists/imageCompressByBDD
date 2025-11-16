@@ -1,0 +1,34 @@
+{
+  "grayscale": [
+    {
+      "name": "gradient",
+      "path": "C:/Users/Augists/Desktop/imageCompressByBDD/data/phase-2/grayscale/gradient.png",
+      "width": 64,
+      "height": 64,
+      "type": "grayscale"
+    },
+    {
+      "name": "concentric",
+      "path": "C:/Users/Augists/Desktop/imageCompressByBDD/data/phase-2/grayscale/concentric.png",
+      "width": 96,
+      "height": 96,
+      "type": "grayscale"
+    }
+  ],
+  "rgb": [
+    {
+      "name": "rgb_blocks",
+      "path": "C:/Users/Augists/Desktop/imageCompressByBDD/data/phase-2/rgb/rgb_blocks.png",
+      "width": 96,
+      "height": 64,
+      "type": "rgb"
+    },
+    {
+      "name": "rgb_rings",
+      "path": "C:/Users/Augists/Desktop/imageCompressByBDD/data/phase-2/rgb/rgb_rings.png",
+      "width": 96,
+      "height": 96,
+      "type": "rgb"
+    }
+  ]
+}

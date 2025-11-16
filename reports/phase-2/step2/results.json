@@ -1,0 +1,50 @@
+[
+  {
+    "name": "gradient",
+    "type": "grayscale",
+    "order": "bit-xy",
+    "nodes": 456
+  },
+  {
+    "name": "gradient",
+    "type": "grayscale",
+    "order": "xy-bit",
+    "nodes": 267
+  },
+  {
+    "name": "concentric",
+    "type": "grayscale",
+    "order": "bit-xy",
+    "nodes": 676
+  },
+  {
+    "name": "concentric",
+    "type": "grayscale",
+    "order": "xy-bit",
+    "nodes": 238
+  },
+  {
+    "name": "rgb_blocks",
+    "type": "rgb",
+    "order": "channel-bit-xy",
+    "nodes": 34
+  },
+  {
+    "name": "rgb_blocks",
+    "type": "rgb",
+    "order": "bit-channel-xy",
+    "nodes": 34
+  },
+  {
+    "name": "rgb_rings",
+    "type": "rgb",
+    "order": "channel-bit-xy",
+    "nodes": 37
+  },
+  {
+    "name": "rgb_rings",
+    "type": "rgb",
+    "order": "bit-channel-xy",
+    "nodes": 37
+  }
+]

@@ -1,0 +1,1 @@
+{"width": 32, "height": 32, "order": ["x4", "x3", "x2", "x1", "x0", "y4", "y3", "y2", "y1", "y0"], "root": 4, "nodes": [{"id": 0, "level": 10, "low": 0, "high": 0}, {"id": 1, "level": 10, "low": 1, "high": 1}, {"id": 2, "level": 9, "low": 0, "high": 1}, {"id": 3, "level": 9, "low": 1, "high": 0}, {"id": 4, "level": 4, "low": 2, "high": 3}]}

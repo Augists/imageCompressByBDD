@@ -1,0 +1,68 @@
+[
+  {
+    "name": "gradient",
+    "type": "grayscale",
+    "original_bytes": 107,
+    "compressed_bytes": 15411,
+    "total_nodes": 311,
+    "non_terminal_nodes": 295,
+    "pixels": 4096,
+    "order_pattern": "interleaved"
+  },
+  {
+    "name": "concentric",
+    "type": "grayscale",
+    "original_bytes": 1855,
+    "compressed_bytes": 213558,
+    "total_nodes": 4332,
+    "non_terminal_nodes": 4316,
+    "pixels": 9216,
+    "order_pattern": "x-first"
+  },
+  {
+    "name": "rgb_blocks",
+    "type": "rgb",
+    "original_bytes": 247,
+    "compressed_bytes": 13484,
+    "total_nodes": 226,
+    "non_terminal_nodes": 178,
+    "pixels": 6144,
+    "order_patterns": [
+      {
+        "channel": "R",
+        "pattern": "x-first"
+      },
+      {
+        "channel": "G",
+        "pattern": "x-first"
+      },
+      {
+        "channel": "B",
+        "pattern": "x-first"
+      }
+    ]
+  },
+  {
+    "name": "rgb_rings",
+    "type": "rgb",
+    "original_bytes": 1113,
+    "compressed_bytes": 312739,
+    "total_nodes": 6440,
+    "non_terminal_nodes": 6392,
+    "pixels": 9216,
+    "order_patterns": [
+      {
+        "channel": "R",
+        "pattern": "x-first"
+      },
+      {
+        "channel": "G",
+        "pattern": "x-first"
+      },
+      {
+        "channel": "B",
+        "pattern": "x-first"
+      }
+    ]
+  }
+]

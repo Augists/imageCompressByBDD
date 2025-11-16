@@ -1,0 +1,37 @@
+{
+  "samples": [
+    {
+      "name": "lenna_gray",
+      "mode": "grayscale",
+      "input_path": "data/real/grayscale/lenna_gray.png",
+      "input_bytes": 38702,
+      "nodes": 49342,
+      "order_pattern": "interleaved",
+      "bdf_bytes": 349524,
+      "zlib_bytes": 208420,
+      "zstd_bytes": 226534
+    },
+    {
+      "name": "colorbars",
+      "mode": "rgb",
+      "input_path": "data/real/rgb/colorbars.png",
+      "input_bytes": 689,
+      "nodes": 792,
+      "order_patterns": ["y-first", "x-first", "y-first"],
+      "bdf_bytes": 5257,
+      "zlib_bytes": 2822,
+      "zstd_bytes": 2628
+    },
+    {
+      "name": "lenna",
+      "mode": "rgb",
+      "input_path": "data/real/rgb/lenna.png",
+      "input_bytes": 473831,
+      "nodes": 546843,
+      "order_patterns": ["interleaved", "interleaved", "interleaved"],
+      "bdf_bytes": 4255797,
+      "zlib_bytes": 2420406,
+      "zstd_bytes": 2588730
+    }
+  ]
+}

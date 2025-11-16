@@ -1,0 +1,49 @@
+[
+  {
+    "input": "data\\real\\grayscale\\lenna_gray.png",
+    "output": "data\\bdf\\real\\lenna_gray.bdf",
+    "mode": "grayscale",
+    "nodes": 49342,
+    "order_pattern": "interleaved",
+    "zlib": true,
+    "zstd": true,
+    "input_bytes": 38702,
+    "bdf_bytes": 349524,
+    "zlib_bytes": 208420,
+    "zstd_bytes": 226534
+  },
+  {
+    "input": "data\\real\\rgb\\colorbars.png",
+    "output": "data\\bdf\\real\\colorbars.bdf",
+    "mode": "rgb",
+    "nodes": 792,
+    "order_patterns": [
+      "y-first",
+      "x-first",
+      "y-first"
+    ],
+    "zlib": true,
+    "zstd": true,
+    "input_bytes": 689,
+    "bdf_bytes": 5257,
+    "zlib_bytes": 2822,
+    "zstd_bytes": 2628
+  },
+  {
+    "input": "data\\real\\rgb\\lenna.png",
+    "output": "data\\bdf\\real\\lenna.bdf",
+    "mode": "rgb",
+    "nodes": 546843,
+    "order_patterns": [
+      "interleaved",
+      "interleaved",
+      "interleaved"
+    ],
+    "zlib": true,
+    "zstd": true,
+    "input_bytes": 473831,
+    "bdf_bytes": 4255797,
+    "zlib_bytes": 2420406,
+    "zstd_bytes": 2588730
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "name": "block_bdd",
+    "bdf_bytes": 380,
+    "json_bytes": 2158,
+    "png_bytes": 137
+  },
+  {
+    "name": "chessboard",
+    "bdf_bytes": 212,
+    "json_bytes": 342,
+    "png_bytes": 80
+  },
+  {
+    "name": "chessboard_cli",
+    "bdf_bytes": 258,
+    "json_bytes": null,
+    "png_bytes": null
+  },
+  {
+    "name": "concentric_grayscale",
+    "bdf_bytes": 22332,
+    "json_bytes": 213558,
+    "png_bytes": 1855
+  },
+  {
+    "name": "diamond",
+    "bdf_bytes": 502,
+    "json_bytes": 3589,
+    "png_bytes": 231
+  },
+  {
+    "name": "diamond_cli",
+    "bdf_bytes": 1420,
+    "json_bytes": null,
+    "png_bytes": null
+  },
+  {
+    "name": "gradient_cli",
+    "bdf_bytes": 5142,
+    "json_bytes": null,
+    "png_bytes": null
+  },
+  {
+    "name": "gradient_grayscale",
+    "bdf_bytes": 1628,
+    "json_bytes": 15411,
+    "png_bytes": 107
+  },
+  {
+    "name": "rgb_blocks_cli",
+    "bdf_bytes": 4000,
+    "json_bytes": null,
+    "png_bytes": null
+  },
+  {
+    "name": "rgb_blocks_rgb",
+    "bdf_bytes": 1744,
+    "json_bytes": 13484,
+    "png_bytes": 247
+  },
+  {
+    "name": "rgb_rings_rgb",
+    "bdf_bytes": 30793,
+    "json_bytes": 312739,
+    "png_bytes": 1113
+  }
+]

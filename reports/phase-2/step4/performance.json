@@ -1,0 +1,20 @@
+[
+  {
+    "name": "gradient",
+    "type": "grayscale",
+    "width": 64,
+    "height": 64,
+    "pixels": 4096,
+    "time_seconds": 0.016111499950056896,
+    "nodes": 1484
+  },
+  {
+    "name": "concentric",
+    "type": "grayscale",
+    "width": 96,
+    "height": 96,
+    "pixels": 9216,
+    "time_seconds": 0.07738679996691644,
+    "nodes": 4332
+  }
+]

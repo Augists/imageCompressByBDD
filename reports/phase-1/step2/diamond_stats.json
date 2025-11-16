@@ -1,0 +1,44 @@
+{
+  "root": 146,
+  "order": [
+    "x5",
+    "x4",
+    "x3",
+    "x2",
+    "x1",
+    "x0",
+    "y5",
+    "y4",
+    "y3",
+    "y2",
+    "y1",
+    "y0"
+  ],
+  "nodes": {
+    "total": 147,
+    "non_terminal": 145,
+    "terminals": 2,
+    "full_binary_nodes": 8190
+  },
+  "compression_ratio_vs_pixels": 0.09533201840894148,
+  "level_counts": {
+    "12": 2,
+    "11": 2,
+    "10": 6,
+    "9": 17,
+    "8": 33,
+    "7": 26,
+    "6": 20,
+    "5": 20,
+    "4": 10,
+    "3": 5,
+    "2": 3,
+    "1": 2,
+    "0": 1
+  },
+  "name": "diamond",
+  "dimensions": {
+    "width": 39,
+    "height": 39
+  }
+}

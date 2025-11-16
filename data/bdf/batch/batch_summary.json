@@ -1,0 +1,41 @@
+[
+  {
+    "input": "data\\phase-1\\samples\\block_bdd.png",
+    "output": "data\\bdf\\batch\\block_bdd.bdf",
+    "mode": "binary",
+    "nodes": 44,
+    "order_pattern": "x-first",
+    "zlib": true,
+    "zstd": true,
+    "input_bytes": 137,
+    "bdf_bytes": 394,
+    "zlib_bytes": 293,
+    "zstd_bytes": 317
+  },
+  {
+    "input": "data\\phase-1\\samples\\chessboard.png",
+    "output": "data\\bdf\\batch\\chessboard.bdf",
+    "mode": "binary",
+    "nodes": 5,
+    "order_pattern": "x-first",
+    "zlib": true,
+    "zstd": true,
+    "input_bytes": 80,
+    "bdf_bytes": 226,
+    "zlib_bytes": 170,
+    "zstd_bytes": 176
+  },
+  {
+    "input": "data\\phase-1\\samples\\diamond.png",
+    "output": "data\\bdf\\batch\\diamond.bdf",
+    "mode": "binary",
+    "nodes": 75,
+    "order_pattern": "interleaved",
+    "zlib": true,
+    "zstd": true,
+    "input_bytes": 231,
+    "bdf_bytes": 520,
+    "zlib_bytes": 372,
+    "zstd_bytes": 404
+  }
+]

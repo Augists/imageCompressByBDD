@@ -1,0 +1,43 @@
+{
+  "samples": [
+    {
+      "name": "chessboard",
+      "width": 32,
+      "height": 32,
+      "data_path": "C:/Users/Augists/Desktop/imageCompressByBDD/data/phase-1/samples/chessboard.png",
+      "grid_visualization": "C:/Users/Augists/Desktop/imageCompressByBDD/reports/phase-1/step1/chessboard_grid.png",
+      "variable_order_visualization": "C:/Users/Augists/Desktop/imageCompressByBDD/reports/phase-1/step1/chessboard_variable_order.png",
+      "variable_order": {
+        "x_bits": 5,
+        "y_bits": 5,
+        "ordering": "x-descending-then-y-descending"
+      }
+    },
+    {
+      "name": "diamond",
+      "width": 39,
+      "height": 39,
+      "data_path": "C:/Users/Augists/Desktop/imageCompressByBDD/data/phase-1/samples/diamond.png",
+      "grid_visualization": "C:/Users/Augists/Desktop/imageCompressByBDD/reports/phase-1/step1/diamond_grid.png",
+      "variable_order_visualization": "C:/Users/Augists/Desktop/imageCompressByBDD/reports/phase-1/step1/diamond_variable_order.png",
+      "variable_order": {
+        "x_bits": 6,
+        "y_bits": 6,
+        "ordering": "x-descending-then-y-descending"
+      }
+    },
+    {
+      "name": "block_bdd",
+      "width": 48,
+      "height": 48,
+      "data_path": "C:/Users/Augists/Desktop/imageCompressByBDD/data/phase-1/samples/block_bdd.png",
+      "grid_visualization": "C:/Users/Augists/Desktop/imageCompressByBDD/reports/phase-1/step1/block_bdd_grid.png",
+      "variable_order_visualization": "C:/Users/Augists/Desktop/imageCompressByBDD/reports/phase-1/step1/block_bdd_variable_order.png",
+      "variable_order": {
+        "x_bits": 6,
+        "y_bits": 6,
+        "ordering": "x-descending-then-y-descending"
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "root": 4,
+  "order": [
+    "x4",
+    "x3",
+    "x2",
+    "x1",
+    "x0",
+    "y4",
+    "y3",
+    "y2",
+    "y1",
+    "y0"
+  ],
+  "nodes": {
+    "total": 5,
+    "non_terminal": 3,
+    "terminals": 2,
+    "full_binary_nodes": 2046
+  },
+  "compression_ratio_vs_pixels": 0.0029296875,
+  "level_counts": {
+    "10": 2,
+    "9": 2,
+    "4": 1
+  },
+  "name": "chessboard",
+  "dimensions": {
+    "width": 32,
+    "height": 32
+  }
+}

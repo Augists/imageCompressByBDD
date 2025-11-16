@@ -1,0 +1,17 @@
+[
+  {
+    "name": "chessboard",
+    "pattern": "x-first",
+    "nodes": 5
+  },
+  {
+    "name": "diamond",
+    "pattern": "interleaved",
+    "nodes": 75
+  },
+  {
+    "name": "block_bdd",
+    "pattern": "x-first",
+    "nodes": 44
+  }
+]

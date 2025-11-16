@@ -1,0 +1,38 @@
+[
+  {
+    "name": "gradient",
+    "pattern": "x-first",
+    "nodes": 1484,
+    "time": 0.015604100015480071
+  },
+  {
+    "name": "gradient",
+    "pattern": "y-first",
+    "nodes": 1484,
+    "time": 0.015166700002737343
+  },
+  {
+    "name": "gradient",
+    "pattern": "interleaved",
+    "nodes": 311,
+    "time": 0.014694100013002753
+  },
+  {
+    "name": "concentric",
+    "pattern": "x-first",
+    "nodes": 4332,
+    "time": 0.07647350005572662
+  },
+  {
+    "name": "concentric",
+    "pattern": "y-first",
+    "nodes": 4332,
+    "time": 0.06638469998142682
+  },
+  {
+    "name": "concentric",
+    "pattern": "interleaved",
+    "nodes": 5720,
+    "time": 0.06792539998423308
+  }
+]

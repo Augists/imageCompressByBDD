@@ -1,0 +1,56 @@
+[
+  {
+    "name": "chessboard",
+    "pattern": "x-first",
+    "nodes": 5,
+    "time": 0.0005470000032801181
+  },
+  {
+    "name": "chessboard",
+    "pattern": "y-first",
+    "nodes": 5,
+    "time": 0.00042910000775009394
+  },
+  {
+    "name": "chessboard",
+    "pattern": "interleaved",
+    "nodes": 5,
+    "time": 0.0004406999796628952
+  },
+  {
+    "name": "diamond",
+    "pattern": "x-first",
+    "nodes": 147,
+    "time": 0.0021423999860417098
+  },
+  {
+    "name": "diamond",
+    "pattern": "y-first",
+    "nodes": 147,
+    "time": 0.001797800010535866
+  },
+  {
+    "name": "diamond",
+    "pattern": "interleaved",
+    "nodes": 75,
+    "time": 0.001753299991833046
+  },
+  {
+    "name": "block_bdd",
+    "pattern": "x-first",
+    "nodes": 44,
+    "time": 0.002017199993133545
+  },
+  {
+    "name": "block_bdd",
+    "pattern": "y-first",
+    "nodes": 56,
+    "time": 0.0017921999969985336
+  },
+  {
+    "name": "block_bdd",
+    "pattern": "interleaved",
+    "nodes": 105,
+    "time": 0.0018108999938704073
+  }
+]

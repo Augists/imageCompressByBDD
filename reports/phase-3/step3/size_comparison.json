@@ -1,0 +1,44 @@
+[
+  {
+    "name": "block_bdd",
+    "bdf_bytes": 908,
+    "json_bytes": 2158,
+    "png_bytes": 137
+  },
+  {
+    "name": "chessboard",
+    "bdf_bytes": 272,
+    "json_bytes": 342,
+    "png_bytes": 80
+  },
+  {
+    "name": "concentric_grayscale",
+    "bdf_bytes": 69718,
+    "json_bytes": 213530,
+    "png_bytes": 1855
+  },
+  {
+    "name": "diamond",
+    "bdf_bytes": 2555,
+    "json_bytes": 7021,
+    "png_bytes": 231
+  },
+  {
+    "name": "gradient_grayscale",
+    "bdf_bytes": 24136,
+    "json_bytes": 71348,
+    "png_bytes": 107
+  },
+  {
+    "name": "rgb_blocks_rgb",
+    "bdf_bytes": 4456,
+    "json_bytes": 13344,
+    "png_bytes": 247
+  },
+  {
+    "name": "rgb_rings_rgb",
+    "bdf_bytes": 103929,
+    "json_bytes": 312599,
+    "png_bytes": 1113
+  }
+]

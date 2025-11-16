@@ -1,0 +1,142 @@
+[
+  {
+    "name": "chessboard",
+    "type": "binary",
+    "width": 32,
+    "height": 32,
+    "recommendation": {
+      "pattern": "y-first",
+      "nodes": 5,
+      "time": 0.0004249999765306711
+    },
+    "candidates": [
+      {
+        "pattern": "x-first",
+        "nodes": 5,
+        "time": 0.0005496999947354198
+      },
+      {
+        "pattern": "y-first",
+        "nodes": 5,
+        "time": 0.0004249999765306711
+      },
+      {
+        "pattern": "interleaved",
+        "nodes": 5,
+        "time": 0.0004351999959908426
+      }
+    ]
+  },
+  {
+    "name": "diamond",
+    "type": "binary",
+    "width": 39,
+    "height": 39,
+    "recommendation": {
+      "pattern": "interleaved",
+      "nodes": 75,
+      "time": 0.0018341999966651201
+    },
+    "candidates": [
+      {
+        "pattern": "x-first",
+        "nodes": 147,
+        "time": 0.0022641999821644276
+      },
+      {
+        "pattern": "y-first",
+        "nodes": 147,
+        "time": 0.001815700001316145
+      },
+      {
+        "pattern": "interleaved",
+        "nodes": 75,
+        "time": 0.0018341999966651201
+      }
+    ]
+  },
+  {
+    "name": "block_bdd",
+    "type": "binary",
+    "width": 48,
+    "height": 48,
+    "recommendation": {
+      "pattern": "x-first",
+      "nodes": 44,
+      "time": 0.001709200005279854
+    },
+    "candidates": [
+      {
+        "pattern": "x-first",
+        "nodes": 44,
+        "time": 0.001709200005279854
+      },
+      {
+        "pattern": "y-first",
+        "nodes": 56,
+        "time": 0.0018463000014889985
+      },
+      {
+        "pattern": "interleaved",
+        "nodes": 105,
+        "time": 0.0018358000088483095
+      }
+    ]
+  },
+  {
+    "name": "gradient",
+    "type": "grayscale",
+    "width": 64,
+    "height": 64,
+    "recommendation": {
+      "pattern": "interleaved",
+      "nodes": 311,
+      "time": 0.015132499975152314
+    },
+    "candidates": [
+      {
+        "pattern": "x-first",
+        "nodes": 1484,
+        "time": 0.01581289997557178
+      },
+      {
+        "pattern": "y-first",
+        "nodes": 1484,
+        "time": 0.01544409999041818
+      },
+      {
+        "pattern": "interleaved",
+        "nodes": 311,
+        "time": 0.015132499975152314
+      }
+    ]
+  },
+  {
+    "name": "concentric",
+    "type": "grayscale",
+    "width": 96,
+    "height": 96,
+    "recommendation": {
+      "pattern": "y-first",
+      "nodes": 4332,
+      "time": 0.06926959994598292
+    },
+    "candidates": [
+      {
+        "pattern": "x-first",
+        "nodes": 4332,
+        "time": 0.0759595999843441
+      },
+      {
+        "pattern": "y-first",
+        "nodes": 4332,
+        "time": 0.06926959994598292
+      },
+      {
+        "pattern": "interleaved",
+        "nodes": 5720,
+        "time": 0.07025029996293597
+      }
+    ]
+  }
+]

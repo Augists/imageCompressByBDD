@@ -1,0 +1,48 @@
+[
+  {
+    "name": "gradient",
+    "type": "grayscale",
+    "pattern": "interleaved"
+  },
+  {
+    "name": "concentric",
+    "type": "grayscale",
+    "pattern": "x-first"
+  },
+  {
+    "name": "rgb_blocks",
+    "type": "rgb",
+    "patterns": [
+      {
+        "channel": "R",
+        "pattern": "x-first"
+      },
+      {
+        "channel": "G",
+        "pattern": "x-first"
+      },
+      {
+        "channel": "B",
+        "pattern": "x-first"
+      }
+    ]
+  },
+  {
+    "name": "rgb_rings",
+    "type": "rgb",
+    "patterns": [
+      {
+        "channel": "R",
+        "pattern": "x-first"
+      },
+      {
+        "channel": "G",
+        "pattern": "x-first"
+      },
+      {
+        "channel": "B",
+        "pattern": "x-first"
+      }
+    ]
+  }
+]
