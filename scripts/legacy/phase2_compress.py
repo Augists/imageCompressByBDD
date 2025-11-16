@@ -25,9 +25,9 @@ if str(SRC) not in sys.path:
 from bdd.core import BDDBuilder
 
 
-META_PATH = ROOT / "data" / "phase-2" / "metadata.json"
-COMPRESSED_DIR = ROOT / "data" / "phase-2" / "compressed"
-REPORT_DIR = ROOT / "reports" / "phase-2" / "step3"
+META_PATH = ROOT / "data" / "samples" / "phase-2" / "metadata.json"
+COMPRESSED_DIR = ROOT / "data" / "samples" / "phase-2" / "compressed"
+REPORT_DIR = ROOT / "reports" / "gray_rgb" / "phase-2" / "step3"
 PIXEL_SCALE = 8
 ORDER_PATTERNS = ["x-first", "y-first", "interleaved"]
 

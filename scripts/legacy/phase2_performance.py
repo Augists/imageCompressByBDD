@@ -28,8 +28,8 @@ from bdd.core import BDDBuilder
 
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA_META = ROOT / "data" / "phase-2" / "metadata.json"
-REPORT_DIR = ROOT / "reports" / "phase-2" / "step4"
+DATA_META = ROOT / "data" / "samples" / "phase-2" / "metadata.json"
+REPORT_DIR = ROOT / "reports" / "gray_rgb" / "phase-2" / "step4"
 
 
 def ensure_dir() -> None:

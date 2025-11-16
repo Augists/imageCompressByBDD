@@ -26,8 +26,8 @@ if str(SRC) not in sys.path:
 from bdd.core import BDDBuilder
 
 
-DATA_META = ROOT / "data" / "phase-2" / "metadata.json"
-REPORT_DIR = ROOT / "reports" / "phase-2" / "step2"
+DATA_META = ROOT / "data" / "samples" / "phase-2" / "metadata.json"
+REPORT_DIR = ROOT / "reports" / "gray_rgb" / "phase-2" / "step2"
 
 
 def ensure_dir() -> None:

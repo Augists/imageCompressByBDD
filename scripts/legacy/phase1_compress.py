@@ -24,9 +24,9 @@ if str(SRC) not in sys.path:
 from bdd.core import BDDBuilder, load_matrix
 
 
-SAMPLE_DIR = ROOT / "data" / "phase-1" / "samples"
-COMPRESSED_DIR = ROOT / "data" / "phase-1" / "compressed"
-REPORT_DIR = ROOT / "reports" / "phase-1" / "step3"
+SAMPLE_DIR = ROOT / "data" / "samples" / "phase-1" / "samples"
+COMPRESSED_DIR = ROOT / "data" / "samples" / "phase-1" / "compressed"
+REPORT_DIR = ROOT / "reports" / "baseline" / "phase-1" / "step3"
 PIXEL_SCALE = 12
 ORDER_PATTERNS = ["x-first", "y-first", "interleaved"]
 

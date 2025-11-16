@@ -18,8 +18,8 @@ import matplotlib.pyplot as plt
 
 
 ROOT = Path(__file__).resolve().parents[2]
-DATA_DIR = ROOT / "data" / "phase-1" / "samples"
-REPORT_DIR = ROOT / "reports" / "phase-1" / "step2"
+DATA_DIR = ROOT / "data" / "samples" / "phase-1" / "samples"
+REPORT_DIR = ROOT / "reports" / "baseline" / "phase-1" / "step2"
 
 
 @dataclass

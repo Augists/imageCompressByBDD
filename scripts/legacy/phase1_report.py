@@ -14,10 +14,10 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 
-ROOT = Path(__file__).resolve().parents[1]
-STEP2_DIR = ROOT / "reports" / "phase-1" / "step2"
-STEP3_DIR = ROOT / "reports" / "phase-1" / "step3"
-REPORT_DIR = ROOT / "reports" / "phase-1" / "step4"
+ROOT = Path(__file__).resolve().parents[2]
+STEP2_DIR = ROOT / "reports" / "baseline" / "phase-1" / "step2"
+STEP3_DIR = ROOT / "reports" / "baseline" / "phase-1" / "step3"
+REPORT_DIR = ROOT / "reports" / "baseline" / "phase-1" / "step4"
 
 
 def ensure_dirs() -> None:

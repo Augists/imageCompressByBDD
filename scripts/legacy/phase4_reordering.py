@@ -28,7 +28,7 @@ from bdd.core import BDDBuilder
 
 ROOT = Path(__file__).resolve().parents[1]
 SAMPLES_META = ROOT / "data" / "phase-1" / "samples" / "metadata.json"
-REPORT_DIR = ROOT / "reports" / "phase-4" / "step1"
+REPORT_DIR = ROOT / "reports" / "heuristics" / "phase-4" / "step1"
 
 PATTERNS = ["x-first", "y-first", "interleaved"]
 
