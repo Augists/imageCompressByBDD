@@ -35,23 +35,18 @@
 - 每个步骤提供 notebook/脚本与可视化证据。
 - `reports/phase-*/` 存放实验、原图与对比数据；`data/` 存放示例与压缩产物。
 
-## 执行进度
-- ✅ Phase 1 Step 1：`reports/phase-1/step1/README.md`
-- ✅ Phase 1 Step 2：`reports/phase-1/step2/README.md`
-- ✅ Phase 1 Step 3（自动顺序、压缩评估）：`reports/phase-1/step3/README.md`
-- ✅ Phase 1 Step 4：`reports/phase-1/step4/README.md`
-- ✅ Phase 2 Step 1：`reports/phase-2/step1/README.md`
-- ✅ Phase 2 Step 2：`reports/phase-2/step2/README.md`
-- ✅ Phase 2 Step 3（自动顺序、端到端解码）：`reports/phase-2/step3/README.md`
-- ✅ Phase 2 Step 4：`reports/phase-2/step4/README.md`
-- ✅ Phase 3 Step 1（格式草案）：`docs/bdd_format.md`
-- ✅ Phase 3 Step 2（BDF 读写与样例）：`reports/phase-3/step2/README.md`
-- ✅ Phase 3 Step 3（BDF vs PNG/JSON，含 varint 节点表）：`reports/phase-3/step3/README.md`
-- ✅ Phase 3 Step 4（BDF CLI 工具，含批处理、auto/order、可选 zlib/zstd）：`reports/phase-3/step4/README.md`
-- ✅ Phase 4 Step 1（变量重排启发式）：`reports/phase-4/step1/README.md`
-- ✅ Phase 4 Step 2（灰度 bit-plane 重排）：`reports/phase-4/step2/README.md`
-- ✅ Phase 4 Step 3（自动顺序推荐）：`reports/phase-4/step3/README.md`
-- ⏳ 后续优化与探索：按需推进。
+## 代码结构（功能视角）
+- 核心库：`src/bdd/core.py`（ROBDD 构建、变量顺序）、`src/bdd/serialize.py`（BDF 读写，varint 节点表）。
+- CLI 工具：`scripts/bdf_cli.py`（压缩/解压、批处理、可选 zlib/zstd、自动顺序）。
+- 功能入口（友好命名）：`scripts/compress_binary.py`、`scripts/compress_gray_rgb.py`、`scripts/export_bdf.py`、`scripts/heuristics_binary.py`、`scripts/heuristics_grayscale.py`、`scripts/auto_order_report.py`。旧 phase* 脚本仍保留，完整映射见 `docs/structure.md`。
+- 数据与报告：`data/`（样例、真实图、BDF），`reports/`（各阶段 README、指标、图表）。
+- Legacy：所有 `phase*` 脚本和旧 `bdf_format.py` 已移至 `scripts/legacy/`，仅供兼容或参考。
+
+## 快速运行
+- 二值压缩（自动顺序）：`python scripts/compress_binary.py`（输出在 `data/phase-1/compressed/`，对比图在 `reports/phase-1/step3/`）。
+- 灰度/RGB 压缩：`python scripts/compress_gray_rgb.py`
+- CLI（带批处理/可选 zlib/zstd）：`python scripts/bdf_cli.py --help`
+- 变量顺序实验：`python scripts/heuristics_binary.py`，`python scripts/heuristics_grayscale.py`
 
 ## 结果解读（真实样例）
 - 我们做了什么：用 CLI 的自动顺序（x/y/interleaved）和 varint 节点表压缩真实灰度/彩色图（Lenna 256×256 灰度、Lenna 512×512 彩色、彩条 RGB），并在 BDF 基础上再选用 zlib/zstd 进行二次压缩。生成的 BDF/压缩文件可在 `data/bdf/real/` 查看。

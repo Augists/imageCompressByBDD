@@ -17,15 +17,15 @@ import matplotlib.pyplot as plt
 from PIL import Image
 
 import sys
+ROOT = Path(__file__).resolve().parents[2]
+SRC = ROOT / "src"
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+if str(SRC) not in sys.path:
+    sys.path.insert(0, str(SRC))
+from bdd.core import BDDBuilder
 
-SCRIPT_DIR = Path(__file__).resolve().parent
-if str(SCRIPT_DIR) not in sys.path:
-    sys.path.append(str(SCRIPT_DIR))
 
-from phase1_build_bdd import BDDBuilder
-
-
-ROOT = Path(__file__).resolve().parents[1]
 DATA_META = ROOT / "data" / "phase-2" / "metadata.json"
 REPORT_DIR = ROOT / "reports" / "phase-2" / "step2"
 

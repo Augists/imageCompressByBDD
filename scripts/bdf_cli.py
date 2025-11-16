@@ -14,33 +14,15 @@ from typing import Dict, List, Tuple
 
 from PIL import Image
 
-SCRIPT_DIR = Path(__file__).resolve().parent
-if str(SCRIPT_DIR) not in sys.path:
-    sys.path.append(str(SCRIPT_DIR))
+ROOT = Path(__file__).resolve().parents[1]
+SRC = ROOT / "src"
+if str(SRC) not in sys.path:
+    sys.path.insert(0, str(SRC))
 
-from bdf_format import NodeEntry, read_bdf, write_bdf
-from phase1_build_bdd import BDDBuilder, load_matrix
+from bdd.serialize import NodeEntry, read_bdf, write_bdf
+from bdd.core import BDDBuilder, load_matrix, make_order
 
 ORDER_PATTERNS = ["x-first", "y-first", "interleaved"]
-
-
-def make_order(width: int, height: int, pattern: str) -> List[str]:
-    x_bits = math.ceil(math.log2(width)) if width > 1 else 1
-    y_bits = math.ceil(math.log2(height)) if height > 1 else 1
-    x_labels = [f"x{idx}" for idx in reversed(range(x_bits))]
-    y_labels = [f"y{idx}" for idx in reversed(range(y_bits))]
-    if pattern == "x-first":
-        return x_labels + y_labels
-    if pattern == "y-first":
-        return y_labels + x_labels
-    order: List[str] = []
-    max_len = max(len(x_labels), len(y_labels))
-    for i in range(max_len):
-        if i < len(x_labels):
-            order.append(x_labels[i])
-        if i < len(y_labels):
-            order.append(y_labels[i])
-    return order
 
 
 def auto_select_order(matrix: List[List[int]]) -> Dict:

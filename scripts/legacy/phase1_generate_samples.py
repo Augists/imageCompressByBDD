@@ -13,7 +13,7 @@ from typing import Callable, Dict, List
 from PIL import Image, ImageDraw
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = ROOT / "data" / "phase-1" / "samples"
 REPORT_DIR = ROOT / "reports" / "phase-1" / "step1"
 PIXEL_SCALE = 16

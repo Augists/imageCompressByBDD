@@ -11,7 +11,7 @@ from typing import Dict, List
 from PIL import Image, ImageDraw, ImageFont
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = ROOT / "data" / "phase-2"
 REPORT_DIR = ROOT / "reports" / "phase-2" / "step1"
 SCALE = 12
