@@ -75,11 +75,9 @@ def build_bdd_from_image(image_path: Path, order_mode: str) -> tuple[dict, list[
 def guess_mode_from_image(image: Image.Image) -> str:
     if image.mode.upper() == "RGB":
         return "rgb"
-    # For single-channel images, decide binary vs grayscale by sampling uniqueness.
-    sample = list(image.convert("L").getdata())[0:2048]
-    unique = set(sample)
-    # If only two intensity levels (0/255 typical), treat as binary.
-    if len(unique) <= 2:
+    # Binary reconstruction can only represent black and white.
+    histogram = image.convert("L").histogram()
+    if not any(histogram[1:255]):
         return "binary"
     return "grayscale"
 
@@ -158,7 +156,8 @@ def merge_nodes_with_offset(builders: List[Tuple[BDDBuilder, int]], start_offset
         for node_id in sorted(builder.nodes.keys()):
             if node_id in (0, 1):
                 continue
-            id_map[node_id] = node_id + offset
+            id_map[node_id] = offset
+            offset += 1
         roots.append(id_map.get(root, root))
         for node_id, node in builder.nodes.items():
             if node_id in (0, 1):
@@ -171,7 +170,6 @@ def merge_nodes_with_offset(builders: List[Tuple[BDDBuilder, int]], start_offset
                     id_map.get(node.high, node.high),
                 )
             )
-        offset = max(id_map.values()) + 1 if id_map else offset
     return merged, roots, offset
 
 
@@ -230,10 +228,12 @@ def reconstruct_image(metadata: dict, nodes: list[NodeEntry], out_path: Path) ->
 
     def walk(root: int, x: int, y: int, order: List[str]) -> int:
         node_id = root
-        for label in order:
+        for _ in order:
             if node_id in (0, 1):
                 break
             node = node_map[node_id]
+            # Reduced BDDs skip variables when both children are identical.
+            label = order[node.level]
             axis = label[0]
             bit_idx = int(label[1:])
             bit = (x >> bit_idx) & 1 if axis == "x" else (y >> bit_idx) & 1
